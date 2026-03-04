@@ -1,0 +1,55 @@
+﻿============================================================
+  WOUND SEGMENTATION - VISUAL EVALUATION
+============================================================
+  Device:     cpu
+  Model:      c:\Users\gowth\Desktop\wound-healing-system\backend\app\models\wound_segmentation_model.pth
+  Output:     c:\Users\gowth\Desktop\wound-healing-system\backend\evaluation_results
+============================================================
+
+  Loading model...
+  Model loaded (trained epoch: 25, val_dice: 0.7175)
+  Total valid pairs: 2686
+  Test set size:     270
+
+  Evaluating 270 test images...
+
+    Processed 50/270
+    Processed 100/270
+    Processed 150/270
+    Processed 200/270
+    Processed 250/270
+    Processed 270/270
+
+============================================================
+  EVALUATION RESULTS
+============================================================
+  Images evaluated: 270
+  Avg Dice:         0.6181  (61.8%)
+  Avg IoU:          0.4865  (48.7%)
+  Avg Accuracy:     0.9335  (93.4%)
+  Avg Precision:    0.7105  (71.1%)
+  Avg Recall:       0.7119  (71.2%)
+
+  --- Top 5 Best (by Dice) ---
+    wound_main-0575.jpg: Dice=0.961 IoU=0.925
+    wound_main-2234.jpg: Dice=0.945 IoU=0.896
+    wound_main-1483.jpg: Dice=0.941 IoU=0.888
+    wound_main-1577.jpg: Dice=0.934 IoU=0.876
+    wound_main-1293.jpg: Dice=0.922 IoU=0.856
+
+  --- Top 5 Worst (by Dice) ---
+    wound_main-1734.jpg: Dice=0.000 IoU=0.000
+    wound_main-0871.jpg: Dice=0.000 IoU=0.000
+    wound_main-1385.jpg: Dice=0.000 IoU=0.000
+    wound_main-0878.jpg: Dice=0.000 IoU=0.000
+    wound_main-0542.jpg: Dice=0.000 IoU=0.000
+
+  Results saved: c:\Users\gowth\Desktop\wound-healing-system\backend\evaluation_results\evaluation_results.json
+
+  Saving worst-case visualizations...
+
+  Visual results saved to: c:\Users\gowth\Desktop\wound-healing-system\backend\evaluation_results
+
+============================================================
+  EVALUATION COMPLETE!
+============================================================

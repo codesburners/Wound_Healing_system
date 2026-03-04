@@ -1,0 +1,34 @@
+{
+  "optimal_threshold": 0.38,
+  "use_tta": true,
+  "use_postprocessing": true,
+  "postprocessing": {
+    "morph_close_kernel": 7,
+    "morph_close_iterations": 2,
+    "morph_open_kernel": 5,
+    "morph_open_iterations": 1,
+    "keep_largest_component": true
+  },
+  "results": {
+    "Baseline (0.5)": {
+      "dice": 0.6181,
+      "iou": 0.4865,
+      "acc": 0.9335
+    },
+    "Optimal Threshold": {
+      "dice": 0.6194,
+      "iou": 0.4873,
+      "acc": 0.9331
+    },
+    "Threshold + PostProc": {
+      "dice": 0.6161,
+      "iou": 0.4847,
+      "acc": 0.9319
+    },
+    "TTA + Thresh + PostProc": {
+      "dice": 0.627,
+      "iou": 0.4965,
+      "acc": 0.9345
+    }
+  }
+}

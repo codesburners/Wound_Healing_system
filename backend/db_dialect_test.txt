@@ -1,0 +1,5 @@
+Dialect: oracle
+Driver: oracledb
+Has _json_serializer: False
+Has _json_deserializer: False
+Has json_serializer: False

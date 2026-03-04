@@ -1,0 +1,49 @@
+# Python environments (root and nested)
+venv/
+whs_env/
+.venv/
+backend/venv/
+backend/.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Backend
+backend/.env
+backend/uploads/
+backend/*.db
+
+# Model weights & large files
+*.pth
+*.pt
+*.h5
+*.onnx
+*.pkl
+
+# Frontend
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/.env*.local
+node_modules/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Misc
+.env
